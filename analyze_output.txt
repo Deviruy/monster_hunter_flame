@@ -1,0 +1,5 @@
+Analyzing monster_hunter_flame...                               
+
+  error - The function 'ChangeNotifierProvider' isn't defined - test\widget_test.dart:16:7 - undefined_function
+  error - The function 'GameState' isn't defined - test\widget_test.dart:17:30 - undefined_function
+
